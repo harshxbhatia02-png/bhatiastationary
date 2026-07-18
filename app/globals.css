@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F8F6F0;
+  color: #141B2E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #C9A227;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Signature element: a punched binding edge, used as a section divider.
+   Reads as the spiral holes of a bound register/notebook -- the shop's
+   own specialty -- rather than a generic wave or angle divider. */
+.binding-edge {
+  position: relative;
+  height: 28px;
+  width: 100%;
+}
+.binding-edge svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* subtle paper grain texture used on light sections */
+.grain-texture {
+  position: relative;
+}
+.grain-texture::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: inherit;
+  pointer-events: none;
+}
+
+.stamp-ring {
+  stroke-dasharray: 2 3;
+}
